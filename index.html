@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Simple Quiz</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+
+  <div class="quiz-container">
+    <h1 id="quiz-title">Simple Quiz</h1>
+
+   <!-- Start screen -->
+   <div id="start-screen">
+    <h2>Welcome to the Quiz!</h2>
+    <button id="start-btn">Start Quiz</button>
+  </div>
+
+  <!-- Quiz box -->
+  <div id="quiz-box" class="hide">
+    <div id="question-container">
+      <div id="question-text"></div>
+      <div id="answer-buttons" class="btn-grid"></div>
+    </div>
+    <button id="next-btn" class="next-button hide">Next</button>
+  </div>
+
+  <!-- Score panel -->
+  <div id="score-panel" class="hide">
+    <h2 id="final-score"></h2>
+    <button id="restart-btn" class="restart-button">Restart Quiz</button>
+  </div>
+</div>
+
+
+  <script src="script.js"></script>
+</body>
+</html>
